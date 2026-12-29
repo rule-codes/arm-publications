@@ -1,10 +1,12 @@
 # arm-publications
 
+Not affiliated with or endorsed by Arm.
+
 Shared root namespace for Arm documents.
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
